@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>氣泡水藍色復古個人網站</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Noto Serif TC", serif;
+  background: #F0F7FF;
+  color: #0A3D62;
+  background-image: radial-gradient(#c4e0ff 1px, transparent 1px);
+  background-size: 30px 30px;
+  overflow-x: hidden;
+}
+
+/* 氣泡動畫 */
+.bubble {
+  position: fixed;
+  bottom: -50px;
+  background: rgba(174, 213, 255, 0.4);
+  border-radius: 50%;
+  animation: rise 8s infinite ease-in;
+  z-index: 0;
+}
+
+@keyframes rise {
+  0% {
+    transform: translateY(0) scale(0.5);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-100vh) scale(1.2);
+    opacity: 0;
+  }
+}
+
+.container {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #ffffff;
+  border: 1px solid #74A6D9;
+  border-radius: 8px;
+  box-shadow: 0 0 25px rgba(10, 61, 98, 0.12);
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background: #0A3D62;
+}
+
+.title {
+  font-size: 32px;
+  color: #0A3D62;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.subtitle {
+  color: #2A5079;
+  font-style: italic;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 20px 0 40px;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  color: #0A3D62;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  background: #E3F2FF;
+}
+
+.section {
+  margin-bottom: 40px;
+}
+
+.section h2 {
+  color: #0A3D62;
+  font-size: 20px;
+  margin-bottom: 15px;
+  padding-left: 10px;
+  border-left: 4px solid #4A89DC;
+}
+
+.card {
+  background: #F5FAFF;
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid #C6E2FF;
+  margin-bottom: 15px;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 50px;
+  color: #666;
+  font-size: 14px;
+}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- 氣泡效果 -->
+<div class="bubble" style="left:10%;width:12px;animation-delay:0s"></div>
+<div class="bubble" style="left:25%;width:20px;animation-delay:1s"></div>
+<div class="bubble" style="left:40%;width:15px;animation-delay:2s"></div>
+<div class="bubble" style="left:55%;width:8px;animation-delay:3s"></div>
+<div class="bubble" style="left:70%;width:18px;animation-delay:4s"></div>
+<div class="bubble" style="left:85%;width:10px;animation-delay:5s"></div>
+<div class="bubble" style="left:95%;width:14px;animation-delay:6s"></div>
+
+<div class="container">
+  <h1 class="title">氣泡水的小世界</h1>
+  <p class="subtitle">深藍復古 · 清涼日常 · 創作記錄</p >
+
+  <div class="nav">
+    <a href=" ">關於我</a >
+    <a href="#note">學習筆記</a >
+    <a href="#gallery">作品展示</a >
+  </div>
+
+  <div class="section" id="about">
+    <h2>💙 關於我</h2>
+    <div class="card">
+      <p>喜歡深藍色、復古風與氣泡水的清爽感。</p >
+      <p>熱愛畫畫、閱讀與記錄生活的每一刻。</p >
+    </div>
+  </div>
+
+  <div class="section" id="note">
+    <h2>📚 學習筆記</h2>
+    <div class="card">
+      <p>保持清爽，保持溫柔，保持向上。</p >
+      <p>像氣泡水一樣，閃閃發亮，充滿活力。</p >
+    </div>
+  </div>
+
+  <div class="section" id="gallery">
+    <h2>🎨 作品展示</h2>
+    <div class="card">
+      <p>這裡將放滿我的創作與日常記錄。</p >
+      <p>以深藍為底色，以清爽為風格。</p >
+    </div>
+  </div>
+
+  <div class="footer">
+    © 2026 氣泡水藍色復古個人網站
+  </div>
+</div>
+
+</body>
+</html>
